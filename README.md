@@ -64,9 +64,27 @@ http://localhost/scentmatch
 
 ---
 
+## 📝 Notes
+
+- **Recommended browser zoom:** **80%** saat membuka halaman **Statistics**.
+- **Environment:** XAMPP (Apache + PHP).
+- **Recommended browser:** Google Chrome atau Microsoft Edge versi terbaru.
+
+---
+
 ## 📷 Screenshots
 
-> Screenshot akan ditambahkan.
+### Home
+
+![Home](docs/screenshots/home.png)
+
+### Recommendation Result
+
+![Result](docs/screenshots/result.png)
+
+### Statistics
+
+![Statistics](docs/screenshots/statistics.png)
 
 ---
 
